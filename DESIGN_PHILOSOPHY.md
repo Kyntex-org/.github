@@ -62,7 +62,9 @@ The foundation is **black, white, and neutral charcoal**, with muted jade as the
 | Brand accent | `accent` | `#91B5A6` | A deliberate action, selection, link, or data emphasis |
 | Text on accent | `onAccent` | `#07090C` | Labels on jade-filled controls |
 | Caution | `caution` | `#E0B45C` | Attention required, with a label or symbol |
-| Destructive/error | `destructive` | `#FF6B6B` | Errors and destructive actions, with context |
+| Destructive/error | `destructive` | `#FF6B6B` | All error text and destructive actions, with context |
+
+**Every error message must be red.** Use `destructive` (`#FF6B6B` on dark surfaces) for the full error text, including the title and explanation. This applies to inline validation, banners, dialogs, and failed operations. A red icon or border alone is insufficient. State what went wrong and how to recover so the message also works without color. Keep cautions amber, progress and ordinary guidance neutral, and recovery buttons in their usual action style.
 
 Let neutral colors occupy most of a composition. Jade should remain a useful point of emphasis; do not tint every icon, heading, border, chart, or background with it. Keep the logo monochrome.
 
@@ -118,7 +120,7 @@ Before accepting a design, check:
 2. Is the visual hierarchy built from content, typography, and spacing?
 3. Is `#91B5A6` used deliberately, with readable contrast and an explicit meaning?
 4. Are the product, logo, screenshots, and claims authentic?
-5. Are missing, pending, failed, incomplete, and sample states represented honestly?
+5. Are missing, pending, failed, incomplete, and sample states represented honestly? Is every error message red and understandable without color?
 6. Does it work with a keyboard, VoiceOver, reduced motion, and larger text?
 7. Does every visual detail improve the experience?
 
